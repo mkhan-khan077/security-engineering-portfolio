@@ -1,7 +1,7 @@
 # Security Engineering Portfolio
 
 Marriam Khan — Senior SIEM/Cribl Engineer | 9+ years enterprise security
-platform engineering | [LinkedIn] | mkhan.khan077@gmail.com
+platform engineering | https://www.linkedin.com/in/marriam-khan-02b71852/ | mkhan.khan077@gmail.com
 
 This repo collects hands-on practice work in detection engineering and SIEM
 platform skills, built to close specific gaps identified against real job
